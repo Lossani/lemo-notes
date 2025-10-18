@@ -1,0 +1,27 @@
+# Core Framework
+fastapi==0.118.0
+uvicorn[standard]==0.37.0
+pydantic==2.11.10
+pydantic-settings==2.11.0
+
+# Database
+sqlalchemy[asyncio]==2.0.43
+asyncpg==0.30.0
+alembic==1.16.5
+
+# Authentication (optional)
+authlib==1.6.5
+python-multipart==0.0.20
+
+# File Storage (optional)  
+minio==7.2.18
+
+# Development
+pytest==8.4.2
+pytest-asyncio==1.2.0
+httpx==0.28.1
+ruff==0.13.3
+mypy==1.18.2
+
+# Additional utilities
+python-dotenv==1.1.1
